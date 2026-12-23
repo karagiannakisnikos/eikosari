@@ -1,148 +1,24 @@
 <!doctype html>
+<!-- Home page of the old address (karagiannakisnikos.github.io/eikosari). The site moved to https://eikosari.github.io/.
+     app/, play/ and privacy/ stay at the old address too: versions of the app up to 1.22 use them. -->
 <html lang="el">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Εικοσάρι – Τεστ & Διαγωνίσματα</title>
-<meta name="description" content="Εικοσάρι: τεστ και διαγωνίσματα για όλο το Δημοτικό, το Γυμνάσιο και το Λύκειο, με πάνω από 25.000 ερωτήσεις ανά τάξη, μάθημα και κεφάλαιο. Για επανάληψη πριν από το τεστ, το διαγώνισμα ή τις Πανελλήνιες.">
-<!-- Link preview in chat apps and social media (Open Graph). -->
+<title>Εικοσάρι</title>
+<link rel="canonical" href="https://eikosari.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Εικοσάρι">
-<meta property="og:url" content="https://karagiannakisnikos.github.io/eikosari/">
+<meta property="og:url" content="https://eikosari.github.io/">
 <meta property="og:title" content="Εικοσάρι – Τεστ & Διαγωνίσματα">
 <meta property="og:description" content="25.000+ ερωτήσεις από Α' Δημοτικού ως Γ' Λυκείου, ανά τάξη, μάθημα και κεφάλαιο. Δωρεάν στο Google Play.">
-<meta property="og:image" content="https://karagiannakisnikos.github.io/eikosari/feature-graphic.png">
+<meta property="og:image" content="https://eikosari.github.io/feature-graphic.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Εικοσάρι">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="icon-512.png">
-<style>
-  :root { --bg: #ffffff; --text: #1f1f1f; --muted: #6e6e6e; --accent: #0A6EBD; --card: #eaf3fb; --gold: #FFC93C; --gold-text: #4a3300; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #141414; --text: #e8e8e8; --muted: #a0a0a0; --accent: #8CC4EC; --card: #1d242b; }
-  }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { background: linear-gradient(135deg, #1C8CE3, #075091); color: #fff; text-align: center; padding: 56px 16px 40px; }
-  header img { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
-  header h1 { margin: 16px 0 4px; font-size: 2.4rem; }
-  header p { margin: 0; opacity: .92; }
-  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
-  .chips span { background: rgba(255,255,255,.16); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: .95rem; }
-  .chips span.gold { background: var(--gold); color: var(--gold-text); }
-  .store { display: inline-block; margin-top: 24px; background: #fff; color: #075091; font-weight: 700; text-decoration: none; padding: 12px 24px; border-radius: 999px; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
-  .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .mode { background: var(--card); border-radius: 16px; padding: 20px; }
-  .mode h2 { margin: 0 0 6px; font-size: 1.15rem; }
-  .mode p { margin: 0; color: var(--muted); }
-  .video { position: relative; aspect-ratio: 16 / 9; margin-bottom: 32px; border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 4px 16px rgba(0,0,0,.15); }
-  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
-  .screens img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,.15); }
-  section { margin-top: 32px; }
-  section h2 { font-size: 1.3rem; margin: 0 0 12px; }
-  .classes { list-style: none; padding: 0; margin: 0; }
-  .classes li { padding: 8px 0; border-bottom: 1px solid rgba(127,127,127,.2); }
-  .classes li:last-child { border-bottom: 0; }
-  .note { color: var(--muted); font-size: .92rem; }
-  footer { border-top: 1px solid rgba(127,127,127,.25); text-align: center; color: var(--muted); padding: 24px 16px; font-size: .9rem; }
-  a { color: var(--accent); }
-</style>
+<script>location.replace('https://eikosari.github.io/' + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://eikosari.github.io/"></noscript>
 </head>
-<body>
-<header>
-  <!-- The app icon (store\icon-512.png). -->
-  <img src="icon-512.png" width="112" height="112" alt="Εικοσάρι">
-  <h1>Εικοσάρι</h1>
-  <p>Τεστ και διαγωνίσματα από Α' Δημοτικού ως Γ' Λυκείου</p>
-  <div class="chips">
-    <span class="gold">25.000+ ερωτήσεις</span>
-    <span>🎒 Δημοτικό</span>
-    <span>🏫 Γυμνάσιο</span>
-    <span>📐 Λύκειο</span>
-    <span>🎓 Πανελλήνιες</span>
-    <span>🔤 Αγγλικά A1–B2</span>
-  </div>
-  <a class="store" href="https://play.google.com/store/apps/details?id=com.eikosari.app">▶ Google Play</a>
-</header>
-
-<main>
-  <!-- The promo video on YouTube (storeideoyoutube.md). -->
-  <div class="video">
-    <iframe src="https://www.youtube-nocookie.com/embed/6harjTn0Kps?rel=0" title="Εικοσάρι" loading="lazy"
-      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-  </div>
-  <div class="modes">
-    <div class="mode">
-      <h2>🦉 Για τους μικρούς</h2>
-      <p>Στο Δημοτικό η κουκουβάγια διαβάζει φωναχτά, με εικόνες, μικρά παιχνίδια, ορθογραφία, προπαίδεια και ιστορίες.</p>
-    </div>
-    <div class="mode">
-      <h2>▶ Εξάσκηση</h2>
-      <p>10 ερωτήσεις από το κεφάλαιο που διάβασες, με σύντομη εξήγηση μετά από κάθε απάντηση.</p>
-    </div>
-    <div class="mode">
-      <h2>📝 Διαγώνισμα</h2>
-      <p>20 ερωτήσεις χωρίς βοήθειες και βαθμός με άριστα το 20.</p>
-    </div>
-    <div class="mode">
-      <h2>📆 Γράφω τεστ!</h2>
-      <p>Βάλε πότε γράφεις και ποια κεφάλαια, κάνε επανάληψη και πάρε υπενθύμιση το βράδυ πριν.</p>
-    </div>
-    <div class="mode">
-      <h2>📕 Τα λάθη μου</h2>
-      <p>Όσα απαντάς λάθος μαζεύονται για επανάληψη και φεύγουν μόλις τα απαντήσεις σωστά.</p>
-    </div>
-    <div class="mode">
-      <h2>📅 Ημερήσιο τεστ</h2>
-      <p>Κάθε μέρα 10 ερωτήσεις της τάξης σου. Κράτα το σερί σου 🔥</p>
-    </div>
-    <div class="mode">
-      <h2>🧩 Ασκήσεις βήμα-βήμα</h2>
-      <p>Λύνεις ασκήσεις Φυσικής σε μικρά βήματα και παίρνεις μονάδες σε κάθε βήμα.</p>
-    </div>
-    <div class="mode">
-      <h2>📊 Πρόοδος</h2>
-      <p>Σε κάθε κεφάλαιο βλέπεις τι έχεις κατακτήσει και τι μένει, με στόχο της μέρας.</p>
-    </div>
-    <div class="mode">
-      <h2>⭐ Επίπεδα και μετάλλια</h2>
-      <p>Μάζεψε πόντους εμπειρίας και κέρδισε μετάλλια σε κάθε μάθημα.</p>
-    </div>
-  </div>
-
-  <!-- Screenshots from the app (store\screenshots). -->
-  <div class="screens">
-    <img src="screens/1-home.png" width="1080" height="2400" alt="Η αρχική οθόνη του Εικοσαριού" loading="lazy">
-    <img src="screens/3-question.png" width="1080" height="2400" alt="Μια ερώτηση πολλαπλής επιλογής" loading="lazy">
-    <img src="screens/4-explanation.png" width="1080" height="2400" alt="Η εξήγηση μετά την απάντηση" loading="lazy">
-  </div>
-
-  <section>
-    <h2>📚 Τάξεις και μαθήματα</h2>
-    <ul class="classes">
-      <li><strong>Α' και Β' Δημοτικού:</strong> Μαθηματικά, Γλώσσα, Μελέτη Περιβάλλοντος, Πληροφορική</li>
-      <li><strong>Γ' και Δ' Δημοτικού:</strong> Μαθηματικά, Γλώσσα, Μελέτη Περιβάλλοντος, Ιστορία, Θρησκευτικά, Πληροφορική</li>
-      <li><strong>Ε' και ΣΤ' Δημοτικού:</strong> Μαθηματικά, Γλώσσα, Φυσικά, Ιστορία, Γεωγραφία, Θρησκευτικά, Κοινωνική και Πολιτική Αγωγή, Πληροφορική</li>
-      <li><strong>Α' Γυμνασίου:</strong> Μαθηματικά, Φυσική, Βιολογία, Γεωγραφία, Πληροφορική, Ιστορία, Αρχαία, Οδύσσεια, Λογοτεχνία, Θρησκευτικά, Τεχνολογία, Οικιακή Οικονομία</li>
-      <li><strong>Β' Γυμνασίου:</strong> Άλγεβρα, Γεωμετρία, Φυσική, Χημεία, Βιολογία, Ιστορία, Γεωγραφία, Πληροφορική, Τεχνολογία, Λογοτεχνία, Θρησκευτικά, Ιλιάδα, Αρχαία</li>
-      <li><strong>Γ' Γυμνασίου:</strong> Μαθηματικά, Φυσική, Χημεία, Βιολογία, Ιστορία, Αρχαία, Ελένη, Φιλοσοφικά κείμενα, Λογοτεχνία, Θρησκευτικά, ΚΠΑ, Python</li>
-      <li><strong>Α' και Β' Λυκείου:</strong> Άλγεβρα, Γεωμετρία, Μαθηματικά Προσανατολισμού, Φυσική, Χημεία, Βιολογία, Αρχαία, Ιστορία, Πληροφορική, Φιλοσοφία, Λογοτεχνία, Θρησκευτικά, Πολιτική Παιδεία, Λατινικά</li>
-      <li><strong>Γ' Λυκείου για Πανελλήνιες:</strong> Νεοελληνική Γλώσσα, Αρχαία, Λατινικά, Μαθηματικά, Φυσική, Χημεία, Βιολογία, Ιστορία, ΑΕΠΠ, ΑΟΘ</li>
-      <li><strong>Αγγλικά A1 έως B2:</strong> γραμματική, λεξιλόγιο, κατανόηση κειμένου</li>
-    </ul>
-  </section>
-
-  <section>
-    <p>Οι ερωτήσεις είναι πολλαπλής επιλογής και Σωστό/Λάθος, με βάση την ύλη του σχολικού έτους 2026-27. Χωρίς λογαριασμό: η πρόοδός σου μένει στο κινητό.</p>
-    <p class="note">Το Εικοσάρι είναι ανεξάρτητη εφαρμογή. Δεν ανήκει και δεν συνδέεται με το Υπουργείο Παιδείας ή κάποιον άλλο δημόσιο φορέα. Οι ερωτήσεις είναι πρωτότυπες και δεν υποκαθιστούν το σχολικό βιβλίο.</p>
-  </section>
-</main>
-
-<footer>
-  <a href="privacy/">Πολιτική απορρήτου</a> ·
-  <a href="mailto:karagiannakis.nikos@gmail.com">karagiannakis.nikos@gmail.com</a>
-</footer>
-</body>
+<body><p><a href="https://eikosari.github.io/">Εικοσάρι</a></p></body>
 </html>
