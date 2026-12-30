@@ -50,7 +50,10 @@
 </main>
 <script>
   // Only the characters a code can have, so nothing else from the URL ends up in the page or the links.
-  var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^0-9A-Z-]/g, '').slice(0, 14);
+  var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^0-9A-Z-]/g, '');
+  // A teacher's test (ET…, see TeacherTest.cs) holds its questions, so it is longer than a game code.
+  var teacher = /^ET[0-9A-Z]{8,80}$/.test(code);
+  if (!teacher) code = code.slice(0, 14);
   var store = 'https://play.google.com/store/apps/details?id=com.eikosari.app' +
     (code ? '&referrer=' + encodeURIComponent('code=' + code) : '');
 
@@ -81,10 +84,25 @@
     // No code to show: the link does everything.
     document.getElementById('code').hidden = true;
   }
+  if (teacher) {
+    document.title = english ? 'Εικοσάρι – Test from your teacher' : 'Εικοσάρι – Τεστ από τον καθηγητή σου';
+    document.getElementById('emoji').textContent = '📝';
+    document.getElementById('heading').textContent = english ? 'A test from your teacher' : 'Τεστ από τον καθηγητή σου';
+    document.getElementById('intro').textContent = english
+      ? 'Tap the button to start it in the Εικοσάρι app (version 1.25 or newer).'
+      : 'Πάτα το κουμπί για να το ξεκινήσεις στο Εικοσάρι (έκδοση 1.25 ή νεότερη).';
+    document.querySelector('#android .muted').textContent = english
+      ? "Don't have the app? We'll take you to Google Play; once you install and open it, the test will be waiting."
+      : 'Δεν έχεις την εφαρμογή; Θα σε πάμε στο Google Play· μόλις την εγκαταστήσεις και την ανοίξεις, το τεστ θα σε περιμένει.';
+    document.querySelector('#other .muted').textContent = english
+      ? 'Εικοσάρι is for Android phones. Scan the code or open this link on your phone.'
+      : 'Το Εικοσάρι είναι για κινητά Android. Σκανάρισε το QR ή άνοιξε αυτόν τον σύνδεσμο από το κινητό σου.';
+    document.getElementById('code').hidden = true;
+  }
   document.getElementById('store').href = store;
 
   var copy = document.getElementById('copy');
-  copy.hidden = !code || friend;
+  copy.hidden = !code || friend || teacher;
   copy.onclick = function () {
     navigator.clipboard.writeText(code).then(function () { copy.textContent = english ? '✅ Copied' : '✅ Αντιγράφηκε'; });
   };
